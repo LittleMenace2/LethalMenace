@@ -1,0 +1,11 @@
+{
+  "name": "LittleMenace",
+  "version_number": "1.0.2",
+  "website_url": "https://github.com/LittleMenace2/LethalMenace",
+  "description": "Adds your boy LittleMenace into the game",
+  "dependencies": [
+    "BunyaPineTree-ModelReplacementAPI-2.3.1",
+    "x753-More_Suits-1.5.2",
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
